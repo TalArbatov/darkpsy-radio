@@ -1,0 +1,18 @@
+services:
+  icecast:
+    image: moul/icecast
+    container_name: radio-icecast
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./icecast/icecast.xml:/etc/icecast2/icecast.xml:ro
+
+  liquidsoap:
+    image: savonet/liquidsoap:v2.4.2
+    container_name: radio-liquidsoap
+    depends_on:
+      - icecast
+    volumes:
+      - ./tracks:/music:ro
+      - ./liquidsoap:/config:ro
+    command: ["/config/radio.liq"]
