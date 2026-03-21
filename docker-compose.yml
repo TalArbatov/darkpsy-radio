@@ -15,4 +15,13 @@ services:
     volumes:
       - ./tracks:/music:ro
       - ./liquidsoap:/config:ro
-    command: ["/config/radio.liq"]
+    command: [ "/config/radio.liq" ]
+
+  backend:
+    build: ./backend
+    container_name: darkpsy-radio-backend
+    environment:
+      PORT: 3060
+      HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:3060:3060"

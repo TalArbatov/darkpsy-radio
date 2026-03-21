@@ -1,0 +1,14 @@
+{
+    "name": "darkpsy-radio-backend",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "node --watch src/server.js",
+        "start": "node src/server.js",
+        "deploy": "bash deploy.sh"
+    },
+    "dependencies": {
+        "fastify": "^5.0.0"
+    }
+}

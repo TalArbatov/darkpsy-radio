@@ -1,0 +1,10 @@
+[
+    {
+        "file": "/music/album-a/01.mp3",
+        "artist": "Artist",
+        "title": "Track",
+        "album": "Album A",
+        "duration": 423,
+        "coverFilename": "cover.jpg"
+    }
+]
